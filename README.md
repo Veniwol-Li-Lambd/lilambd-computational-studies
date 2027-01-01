@@ -22,7 +22,12 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [16 · Exothermic reactor states](studies/16-exothermic-reactor.md) | 76-point cooling sweep, 37 three-root cases | Bracketed equilibria and independent BDF |
 | [17 · Optothermal absorption](studies/17-optothermal-absorption.md) | 12 cases; feedback −4.052 to +2.306 K at highest irradiance | Complex characteristic matrix and thermal balance |
 
-Series 01–17: 2027-01-01.
+| [18 · Elastic-pipe water hammer](studies/18-elastic-pipe-water-hammer.md) | 18 cases; stiff pipe rapid rise 905.162 kPa, slow 226.291 kPa | Independent characteristic delay series |
+| [19 · Layered consolidation](studies/19-layered-consolidation.md) | 18 cases; slow upper layer 147.28 days to 90% one-sided vs 26.36 days double drainage | Terzaghi series and independent thermal analogy |
+| [20 · Electrochemical thermal feedback](studies/20-battery-diffusion-thermal.md) | 27 cases; temperature error ≤6.93×10⁻⁶ K | Independently assembled continuous BDF |
+| [21 · Ventilation and dehumidification](studies/21-hvac-envelope-dehumidification.md) | 81 cases; outdoor-air fraction changes RH and coil load | Closed-form moisture balance, heat resistance, EnergyPlus |
+
+Series 01–21: 2027-01-01.
 
 ## Reproduce
 
@@ -40,5 +45,7 @@ The independent reference for studies 01–03 uses Python 3.13 and its standard 
 - [Advanced numerical measurements and reproducibility](advanced/README.md)
 - [Multidisciplinary science measurements and independent verification](science/README.md)
 - [Multiphysics measurements and independent verification](multiphysics/README.md)
+- [Coupled design measurements and independent verification](coupled-design/README.md)
+- [日本語の研究概要](coupled-design/ja.md)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
