@@ -31,7 +31,12 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [24 · Groundwater tracer recovery](studies/24-groundwater-removal.md) | 36 scenarios; recovery versus drawdown | Independent face flux Radau/BDF and mass inventory |
 | [25 · Phase-change useful heat](studies/25-pcm-useful-heat.md) | 54 scenarios; stored heat and useful outlet threshold | Independent BDF, NTU and Stefan limits |
 
-Series 01–25: 2027-01-01.
+| [26 · Orbital thermal and power design](studies/26-orbital-thermal-power.md) | 36 cases; 2 satisfy synthetic final-orbit temperature, reserve and load criteria | Kepler shadow, independent thermal-electrical replay |
+| [27 · MEMS dynamic pull-in](studies/27-mems-pullin.md) | 36 response cases, 7 damping thresholds; undamped step voltage ratio 0.918558 | Cubic equilibrium, energy barrier, BDF |
+| [28 · Sediment bed waves](studies/28-sediment-bed-waves.md) | 36 runs; nonlinear migration and diffusion, conservation 5.54×10⁻¹⁸ m | Fourier mode, conservative replay, existing WENO comparison |
+| [29 · Aggregate oxygen supply](studies/29-aggregate-oxygen.md) | 72 runs, 9 critical radii; maximum BVP root difference 0.01061 µm | Independent radial finite volumes and collocation |
+
+Series 01–29: 2027-01-01 to 2027-01-02.
 
 ## Reproduce
 
@@ -53,5 +58,7 @@ The independent reference for studies 01–03 uses Python 3.13 and its standard 
 - [日本語の研究概要](coupled-design/ja.md)
 - [Single-topic studies and independent reproduction](deep-studies/README.md)
 - [日本語の個別研究記事](deep-studies/ja/)
+- [Frontier single-topic studies](frontier-studies/README.md)
+- [日本語の個別研究記事・第26–29回](frontier-studies/ja/)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
