@@ -1,0 +1,855 @@
+{
+  "queue": {
+    "scenarios": [
+      {
+        "id": "normal",
+        "jobs": 391,
+        "hourly_arrivals": [
+          4,
+          3,
+          2,
+          2,
+          4,
+          9,
+          16,
+          24,
+          30,
+          27,
+          18,
+          14,
+          20,
+          26,
+          25,
+          22,
+          30,
+          32,
+          30,
+          22,
+          15,
+          8,
+          5,
+          3
+        ]
+      },
+      {
+        "id": "morning_surge",
+        "jobs": 429,
+        "hourly_arrivals": [
+          4,
+          3,
+          2,
+          2,
+          4,
+          9,
+          21,
+          32,
+          40,
+          36,
+          24,
+          14,
+          20,
+          26,
+          25,
+          22,
+          30,
+          32,
+          30,
+          22,
+          15,
+          8,
+          5,
+          3
+        ]
+      },
+      {
+        "id": "evening_surge",
+        "jobs": 435,
+        "hourly_arrivals": [
+          4,
+          3,
+          2,
+          2,
+          4,
+          9,
+          16,
+          24,
+          30,
+          27,
+          18,
+          14,
+          20,
+          26,
+          25,
+          29,
+          40,
+          42,
+          40,
+          29,
+          15,
+          8,
+          5,
+          3
+        ]
+      },
+      {
+        "id": "slow_service",
+        "jobs": 391,
+        "hourly_arrivals": [
+          4,
+          3,
+          2,
+          2,
+          4,
+          9,
+          16,
+          24,
+          30,
+          27,
+          18,
+          14,
+          20,
+          26,
+          25,
+          22,
+          30,
+          32,
+          30,
+          22,
+          15,
+          8,
+          5,
+          3
+        ]
+      }
+    ],
+    "plans": 8,
+    "candidate_scenario_pairs": 32,
+    "selected": "extended",
+    "selected_cost": 2926,
+    "baseline_cost": 832,
+    "feasible_ids": [
+      "extended",
+      "max"
+    ],
+    "targets": {
+      "wait_threshold": 180,
+      "min_sla": 0.9,
+      "max_unserved": 0,
+      "max_overtime": 0,
+      "max_peak_queue": 180,
+      "max_final_queue": 0,
+      "max_delay": 2000000
+    },
+    "comparison_values": 192,
+    "max_absolute_errors": {
+      "sla": 0.0,
+      "unserved": 0.0,
+      "overtime": 0.0,
+      "peak_queue": 0.0,
+      "final_queue": 0.0,
+      "delay": 0.0
+    },
+    "performance": {
+      "runs": 3,
+      "seconds": [
+        0.040659100050106645,
+        0.04162509995512664,
+        0.04302150011062622
+      ],
+      "median_seconds": 0.04162509995512664
+    },
+    "reference_performance": {
+      "runs": 3,
+      "seconds": [
+        0.025279599940404296,
+        0.02486440003849566,
+        0.02488050004467368
+      ],
+      "median_seconds": 0.02488050004467368
+    },
+    "plan_metrics": [
+      {
+        "plan": "lean",
+        "scenario": "normal",
+        "cost": 832,
+        "sla": 0.07161125319693094,
+        "unserved": 132,
+        "overtime": 0,
+        "peak_queue": 3150.0,
+        "final_queue": 2221.875,
+        "delay": 107780625.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "lean",
+        "scenario": "morning_surge",
+        "cost": 832,
+        "sla": 0.039627039627039624,
+        "unserved": 157,
+        "overtime": 0,
+        "peak_queue": 4218.75,
+        "final_queue": 3290.625,
+        "delay": 167113125.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "lean",
+        "scenario": "evening_surge",
+        "cost": 832,
+        "sla": 0.052873563218390804,
+        "unserved": 161,
+        "overtime": 0,
+        "peak_queue": 4387.5,
+        "final_queue": 3459.375,
+        "delay": 136738125.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "lean",
+        "scenario": "slow_service",
+        "cost": 832,
+        "sla": 0.043478260869565216,
+        "unserved": 185,
+        "overtime": 0,
+        "peak_queue": 3150.0,
+        "final_queue": 2221.875,
+        "delay": 107780625.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "base",
+        "scenario": "normal",
+        "cost": 1464,
+        "sla": 0.36061381074168797,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 590.625,
+        "final_queue": 0.0,
+        "delay": 9423843.75,
+        "verification_error": 0
+      },
+      {
+        "plan": "base",
+        "scenario": "morning_surge",
+        "cost": 1464,
+        "sla": 0.22843822843822845,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 1209.375,
+        "final_queue": 0.0,
+        "delay": 42599605.2631579,
+        "verification_error": 0
+      },
+      {
+        "plan": "base",
+        "scenario": "evening_surge",
+        "cost": 1464,
+        "sla": 0.2850574712643678,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 1771.875,
+        "final_queue": 0.0,
+        "delay": 33113330.35714286,
+        "verification_error": 0
+      },
+      {
+        "plan": "base",
+        "scenario": "slow_service",
+        "cost": 1464,
+        "sla": 0.09974424552429667,
+        "unserved": 2,
+        "overtime": 0,
+        "peak_queue": 590.625,
+        "final_queue": 0.0,
+        "delay": 9423843.75,
+        "verification_error": 0
+      },
+      {
+        "plan": "peak",
+        "scenario": "normal",
+        "cost": 1862,
+        "sla": 0.7519181585677749,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "peak",
+        "scenario": "morning_surge",
+        "cost": 1862,
+        "sla": 0.7272727272727273,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 337.5,
+        "final_queue": 0.0,
+        "delay": 2272500.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "peak",
+        "scenario": "evening_surge",
+        "cost": 1862,
+        "sla": 0.5793103448275863,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 731.25,
+        "final_queue": 0.0,
+        "delay": 7973437.5,
+        "verification_error": 0
+      },
+      {
+        "plan": "peak",
+        "scenario": "slow_service",
+        "cost": 1862,
+        "sla": 0.40153452685422,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "high",
+        "scenario": "normal",
+        "cost": 2096,
+        "sla": 0.8670076726342711,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "high",
+        "scenario": "morning_surge",
+        "cost": 2096,
+        "sla": 0.7925407925407926,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 337.5,
+        "final_queue": 0.0,
+        "delay": 2272500.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "high",
+        "scenario": "evening_surge",
+        "cost": 2096,
+        "sla": 0.6735632183908046,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 731.25,
+        "final_queue": 0.0,
+        "delay": 7973437.5,
+        "verification_error": 0
+      },
+      {
+        "plan": "high",
+        "scenario": "slow_service",
+        "cost": 2096,
+        "sla": 0.5242966751918159,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "adaptive",
+        "scenario": "normal",
+        "cost": 2260,
+        "sla": 0.8618925831202046,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "adaptive",
+        "scenario": "morning_surge",
+        "cost": 2260,
+        "sla": 0.9020979020979021,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "adaptive",
+        "scenario": "evening_surge",
+        "cost": 2260,
+        "sla": 0.8022988505747126,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 56.25,
+        "final_queue": 0.0,
+        "delay": 322159.0909090909,
+        "verification_error": 0
+      },
+      {
+        "plan": "adaptive",
+        "scenario": "slow_service",
+        "cost": 2260,
+        "sla": 0.7135549872122762,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "reserve",
+        "scenario": "normal",
+        "cost": 2928,
+        "sla": 0.979539641943734,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "reserve",
+        "scenario": "morning_surge",
+        "cost": 2928,
+        "sla": 0.9790209790209791,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "reserve",
+        "scenario": "evening_surge",
+        "cost": 2928,
+        "sla": 0.9264367816091954,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "reserve",
+        "scenario": "slow_service",
+        "cost": 2928,
+        "sla": 0.8951406649616368,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "extended",
+        "scenario": "normal",
+        "cost": 2926,
+        "sla": 0.9974424552429667,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "extended",
+        "scenario": "morning_surge",
+        "cost": 2926,
+        "sla": 0.9883449883449883,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "extended",
+        "scenario": "evening_surge",
+        "cost": 2926,
+        "sla": 0.9816091954022989,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 56.25,
+        "final_queue": 0.0,
+        "delay": 322159.0909090909,
+        "verification_error": 0
+      },
+      {
+        "plan": "extended",
+        "scenario": "slow_service",
+        "cost": 2926,
+        "sla": 0.9667519181585678,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "max",
+        "scenario": "normal",
+        "cost": 3360,
+        "sla": 0.9974424552429667,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "max",
+        "scenario": "morning_surge",
+        "cost": 3360,
+        "sla": 0.993006993006993,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "max",
+        "scenario": "evening_surge",
+        "cost": 3360,
+        "sla": 0.9816091954022989,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      },
+      {
+        "plan": "max",
+        "scenario": "slow_service",
+        "cost": 3360,
+        "sla": 0.9846547314578005,
+        "unserved": 0,
+        "overtime": 0,
+        "peak_queue": 0,
+        "final_queue": 0.0,
+        "delay": 0.0,
+        "verification_error": 0
+      }
+    ],
+    "fault_tests": {
+      "understaffed_and_undersized": true,
+      "road_capacity_zero": true
+    }
+  },
+  "sensor": {
+    "grid_size": [
+      31,
+      14
+    ],
+    "candidates": 12,
+    "targets": 48,
+    "groups": 4,
+    "selected": [
+      "R1B",
+      "R1C",
+      "R2B",
+      "R2C",
+      "R3B",
+      "R3C",
+      "R4B",
+      "R4C"
+    ],
+    "cost": 6620,
+    "no_failure_cost": 3010,
+    "min_probability": 0.94,
+    "min_dwell_seconds": 86400.0,
+    "max_gap_seconds": 0.0,
+    "normal_and_single_failure_cases": 9,
+    "local_outage_reports": 12,
+    "visibility_comparisons": 576,
+    "visibility_mismatches": 0,
+    "exhaustive_subsets": 4096,
+    "performance": {
+      "runs": 3,
+      "seconds": [
+        0.3278597998432815,
+        0.3502547999378294,
+        0.2781018998939544
+      ],
+      "median_seconds": 0.3278597998432815
+    },
+    "reference_performance": {
+      "runs": 3,
+      "seconds": [
+        0.08186229993589222,
+        0.08367539988830686,
+        0.09135100012645125
+      ],
+      "median_seconds": 0.08367539988830686
+    },
+    "old_limit_rejected": true,
+    "fault_tests": {
+      "budget_one_unit_short": true,
+      "one_sensor_unavailable": true,
+      "room_uncovered": true
+    },
+    "group_costs": [
+      {
+        "cost": 1550,
+        "selected": [
+          "R1B",
+          "R1C"
+        ]
+      },
+      {
+        "cost": 1620,
+        "selected": [
+          "R2B",
+          "R2C"
+        ]
+      },
+      {
+        "cost": 1690,
+        "selected": [
+          "R3B",
+          "R3C"
+        ]
+      },
+      {
+        "cost": 1760,
+        "selected": [
+          "R4B",
+          "R4C"
+        ]
+      }
+    ]
+  },
+  "database": {
+    "source_rows": 30000,
+    "target_rows": 30000,
+    "shards": 7,
+    "maximum_shard_rows": 5000,
+    "normal_counts": {
+      "missing": 0,
+      "extra": 0,
+      "changed": 0,
+      "missing_key": 0,
+      "null_key": 0,
+      "duplicate_key": 0,
+      "unchanged": 30000
+    },
+    "fault_counts": {
+      "missing": 1,
+      "extra": 1,
+      "changed": 1,
+      "missing_key": 0,
+      "null_key": 0,
+      "duplicate_key": 2,
+      "unchanged": 29997
+    },
+    "reference_equal": true,
+    "roundtrip": {
+      "source_rows": 30000,
+      "target_rows": 30000,
+      "recovered_rows": 30000,
+      "roundtrip_differences": 0
+    },
+    "performance": {
+      "runs": 3,
+      "seconds": [
+        0.8727673999965191,
+        0.943570600124076,
+        0.9186144000850618
+      ],
+      "median_seconds": 0.9186144000850618
+    },
+    "sql_compare_performance": {
+      "runs": 3,
+      "seconds": [
+        0.14529969985596836,
+        0.13523770007304847,
+        0.13688519992865622
+      ],
+      "median_seconds": 0.13688519992865622
+    },
+    "sqlite_roundtrip_performance": {
+      "runs": 3,
+      "seconds": [
+        0.09623089991509914,
+        0.09574769996106625,
+        0.09772940003313124
+      ],
+      "median_seconds": 0.09623089991509914
+    },
+    "fault_performance": {
+      "runs": 1,
+      "seconds": [
+        0.8954233000986278
+      ],
+      "median_seconds": 0.8954233000986278
+    },
+    "old_limit_rejected": true,
+    "normal_ready": true,
+    "fault_ready": false,
+    "fault_blockers": {
+      "rows": 4,
+      "constraints": 4,
+      "rollback_mapping": 4,
+      "cdc_barrier": 4,
+      "sequences": 4,
+      "sqlite_rehearsal": 4
+    },
+    "fault_tests": {
+      "missing_changed_extra_duplicate": true,
+      "wal_gap": true,
+      "stale_backup": true
+    },
+    "shard_results": [
+      {
+        "lower": 0,
+        "upper": 5000,
+        "source_count": 4999,
+        "target_count": 4999,
+        "ready": true,
+        "row_counts": {
+          "missing": 0,
+          "extra": 0,
+          "changed": 0,
+          "missing_key": 0,
+          "null_key": 0,
+          "duplicate_key": 0,
+          "unchanged": 4999
+        }
+      },
+      {
+        "lower": 5000,
+        "upper": 10000,
+        "source_count": 5000,
+        "target_count": 4999,
+        "ready": false,
+        "row_counts": {
+          "missing": 1,
+          "extra": 0,
+          "changed": 0,
+          "missing_key": 0,
+          "null_key": 0,
+          "duplicate_key": 0,
+          "unchanged": 4999
+        }
+      },
+      {
+        "lower": 10000,
+        "upper": 15000,
+        "source_count": 5000,
+        "target_count": 5000,
+        "ready": false,
+        "row_counts": {
+          "missing": 0,
+          "extra": 0,
+          "changed": 1,
+          "missing_key": 0,
+          "null_key": 0,
+          "duplicate_key": 0,
+          "unchanged": 4999
+        }
+      },
+      {
+        "lower": 15000,
+        "upper": 20000,
+        "source_count": 5000,
+        "target_count": 5001,
+        "ready": false,
+        "row_counts": {
+          "missing": 0,
+          "extra": 0,
+          "changed": 0,
+          "missing_key": 0,
+          "null_key": 0,
+          "duplicate_key": 2,
+          "unchanged": 4999
+        }
+      },
+      {
+        "lower": 20000,
+        "upper": 25000,
+        "source_count": 5000,
+        "target_count": 5000,
+        "ready": true,
+        "row_counts": {
+          "missing": 0,
+          "extra": 0,
+          "changed": 0,
+          "missing_key": 0,
+          "null_key": 0,
+          "duplicate_key": 0,
+          "unchanged": 5000
+        }
+      },
+      {
+        "lower": 25000,
+        "upper": 30000,
+        "source_count": 5000,
+        "target_count": 5000,
+        "ready": true,
+        "row_counts": {
+          "missing": 0,
+          "extra": 0,
+          "changed": 0,
+          "missing_key": 0,
+          "null_key": 0,
+          "duplicate_key": 0,
+          "unchanged": 5000
+        }
+      },
+      {
+        "lower": 30000,
+        "upper": 35000,
+        "source_count": 1,
+        "target_count": 1,
+        "ready": true,
+        "row_counts": {
+          "missing": 0,
+          "extra": 0,
+          "changed": 0,
+          "missing_key": 0,
+          "null_key": 0,
+          "duplicate_key": 0,
+          "unchanged": 1
+        }
+      },
+      {
+        "lower": 35000,
+        "upper": 40000,
+        "source_count": 0,
+        "target_count": 1,
+        "ready": false,
+        "row_counts": {
+          "missing": 0,
+          "extra": 1,
+          "changed": 0,
+          "missing_key": 0,
+          "null_key": 0,
+          "duplicate_key": 0,
+          "unchanged": 0
+        }
+      }
+    ]
+  }
+}
