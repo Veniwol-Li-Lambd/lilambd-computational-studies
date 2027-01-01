@@ -26,8 +26,12 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [19 · Layered consolidation](studies/19-layered-consolidation.md) | 18 cases; slow upper layer 147.28 days to 90% one-sided vs 26.36 days double drainage | Terzaghi series and independent thermal analogy |
 | [20 · Electrochemical thermal feedback](studies/20-battery-diffusion-thermal.md) | 27 cases; temperature error ≤6.93×10⁻⁶ K | Independently assembled continuous BDF |
 | [21 · Ventilation and dehumidification](studies/21-hvac-envelope-dehumidification.md) | 81 cases; outdoor-air fraction changes RH and coil load | Closed-form moisture balance, heat resistance, EnergyPlus |
+| [22 · Piezoelectric load design](studies/22-piezo-load-design.md) | 27 conditions; selected resistance 13.017–18.039 kΩ under nominal coupling | Direct coupled block matrix and power conservation |
+| [23 · Vibroacoustic cavity](studies/23-vibroacoustic-cavity.md) | 27 runs; peak pressure and resonance switching | Independent coupled matrix and frequency-grid study |
+| [24 · Groundwater tracer recovery](studies/24-groundwater-removal.md) | 36 scenarios; recovery versus drawdown | Independent face flux Radau/BDF and mass inventory |
+| [25 · Phase-change useful heat](studies/25-pcm-useful-heat.md) | 54 scenarios; stored heat and useful outlet threshold | Independent BDF, NTU and Stefan limits |
 
-Series 01–21: 2027-01-01.
+Series 01–25: 2027-01-01.
 
 ## Reproduce
 
@@ -47,5 +51,7 @@ The independent reference for studies 01–03 uses Python 3.13 and its standard 
 - [Multiphysics measurements and independent verification](multiphysics/README.md)
 - [Coupled design measurements and independent verification](coupled-design/README.md)
 - [日本語の研究概要](coupled-design/ja.md)
+- [Single-topic studies and independent reproduction](deep-studies/README.md)
+- [日本語の個別研究記事](deep-studies/ja/)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
