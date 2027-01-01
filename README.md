@@ -11,8 +11,13 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [05 · Continuous moving-target visibility](studies/05-moving-target-visibility.md) | Seven observers; continuous qualification 29/40 s; sampled 4 s estimate 16 s | Exact rational wall projection and event sweep |
 | [06 · Repair fleet first-passage risk](studies/06-repair-first-passage-risk.md) | 12 machines; 1,056 CTMC values; staffing-only risk constraints infeasible | Matrix exponential with absorbing states |
 | [07 · Two-dimensional advection–diffusion](studies/07-advection-diffusion-convergence.md) | Nine numerical runs; 27,648 fine-grid Fourier averages; WENO-Z RMS 1.27×10⁻⁵ at 96² | Exact complex Fourier cell integrals and refinement |
+| [08 · Dam-break waves](studies/08-dam-break.md) | 12 simulations; 640-cell depth L1 ≤0.00870 m² | Ritter/Stoker exact cell averages and adaptive quadrature |
+| [09 · Dielectric mirror design](studies/09-dielectric-mirror.md) | Six pairs meet 95% reflectance across 18 scenarios | Independent characteristic matrices |
+| [10 · Cantilever dynamic response](studies/10-beam-modal-response.md) | Six corrected modes within 7.34×10⁻¹⁰ m/N | Direct dynamic stiffness and eigenmode sum |
+| [11 · Quantum tunnelling](studies/11-quantum-tunnelling.md) | Fine-grid transmission error ≤9.01×10⁻⁴ | Independent Gaussian spectrum integration |
+| [12 · Synthetic tomography](studies/12-synthetic-tomography.md) | Four geometries; TV image L2 0.0664–0.1438 | Independent finite-bin quadrature and image norms |
 
-Series 01–03 and 04–07: 2027-01-01.
+Series 01–12: 2027-01-01.
 
 ## Reproduce
 
@@ -21,12 +26,13 @@ python reference.py
 python verify_results.py
 ```
 
-The independent reference for studies 01–03 uses Python 3.13 and its standard library. Studies 04–07 use NumPy and SciPy for the independent [advanced reference checks](advanced/README.md). The figures and results were generated from the experiments. The integrated measurements were obtained on Windows using Python 3.13; medians are from three repeated local runs. Timing measurements include the listed computational work and are not cross-machine performance guarantees.
+The independent reference for studies 01–03 uses Python 3.13 and its standard library. Studies 04–07 use NumPy and SciPy for the independent [advanced reference checks](advanced/README.md). Studies 08–12 include additional independent [science reference checks](science/README.md). The figures and results were generated from the experiments. The integrated measurements were obtained on Windows using Python 3.13; the earlier series reports medians from three repeated local runs, and series 08–12 records the elapsed time of individual runs. Timing measurements include the listed computational work and are not cross-machine performance guarantees.
 
 - [Machine-readable benchmark measurements](benchmark_results.json)
 - [Detailed capacity comparison](queue_comparison.csv)
 - [Standalone fixture and reference implementation](reference.py)
 - [Independent result-checking entry point](verify_results.py)
 - [Advanced numerical measurements and reproducibility](advanced/README.md)
+- [Multidisciplinary science measurements and independent verification](science/README.md)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
