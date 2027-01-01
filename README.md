@@ -36,7 +36,12 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [28 · Sediment bed waves](studies/28-sediment-bed-waves.md) | 36 runs; nonlinear migration and diffusion, conservation 5.54×10⁻¹⁸ m | Fourier mode, conservative replay, existing WENO comparison |
 | [29 · Aggregate oxygen supply](studies/29-aggregate-oxygen.md) | 72 runs, 9 critical radii; maximum BVP root difference 0.01061 µm | Independent radial finite volumes and collocation |
 
-Series 01–29: 2027-01-01 to 2027-01-02.
+| [30 · Microchannel cold plate optimisation](studies/30-microchannel-coldplate-design.md) | 105 geometries and 19 refinements; temperature and pumping trade-off; 744 reference scenarios | Independent matrix elimination and published hydraulic measurements |
+| [31 · Vibration fatigue](studies/31-vibration-fatigue-spectrum.md) | 45 cases; damping and secondary resonance change synthetic Miner damage | Direct dynamic stiffness and four-point cycle counting |
+| [32 · RF tolerance-aware matching](studies/32-robust-rf-impedance-transformer.md) | 156 candidates across 12 process corners; three sections reduce reflection at the cost of delivery | Independent recursive impedance and power transfer |
+| [33 · Inverse thermal sensor design](studies/33-inverse-thermal-sensor-placement.md) | 180 inverse fits; 43 warnings; 28 independent refits | Independent FV observations, analytic slab and residual comparison |
+
+Series 01–33: 2027-01-01 to 2027-01-02.
 
 ## Reproduce
 
@@ -60,5 +65,7 @@ The independent reference for studies 01–03 uses Python 3.13 and its standard 
 - [日本語の個別研究記事](deep-studies/ja/)
 - [Frontier single-topic studies](frontier-studies/README.md)
 - [日本語の個別研究記事・第26–29回](frontier-studies/ja/)
+- [Design optimisation and identification studies](design-studies/README.md)
+- [日本語の個別研究記事・第30–33回](design-studies/ja/)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
