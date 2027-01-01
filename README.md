@@ -16,8 +16,13 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [10 · Cantilever dynamic response](studies/10-beam-modal-response.md) | Six corrected modes within 7.34×10⁻¹⁰ m/N | Direct dynamic stiffness and eigenmode sum |
 | [11 · Quantum tunnelling](studies/11-quantum-tunnelling.md) | Fine-grid transmission error ≤9.01×10⁻⁴ | Independent Gaussian spectrum integration |
 | [12 · Synthetic tomography](studies/12-synthetic-tomography.md) | Four geometries; TV image L2 0.0664–0.1438 | Independent finite-bin quadrature and image norms |
+| [13 · Thermoelastic laminate](studies/13-thermoelastic-laminate.md) | 13 runs; steady cross-section and transient refinement | Gaussian section integration and thermal matrix exponential |
+| [14 · Hydraulic heat exchange](studies/14-hydraulic-heat-exchange.md) | 18 runs; 256-cell heat-rate error ≤1.612 W | Poiseuille and matrix exponential |
+| [15 · Electrothermal feedback](studies/15-electrothermal-feedback.md) | 12 distributed runs; hotspot and current-drive threshold | Independent nonlinear heat balance and transient integration |
+| [16 · Exothermic reactor states](studies/16-exothermic-reactor.md) | 76-point cooling sweep, 37 three-root cases | Bracketed equilibria and independent BDF |
+| [17 · Optothermal absorption](studies/17-optothermal-absorption.md) | 12 cases; feedback −4.052 to +2.306 K at highest irradiance | Complex characteristic matrix and thermal balance |
 
-Series 01–12: 2027-01-01.
+Series 01–17: 2027-01-01.
 
 ## Reproduce
 
@@ -26,7 +31,7 @@ python reference.py
 python verify_results.py
 ```
 
-The independent reference for studies 01–03 uses Python 3.13 and its standard library. Studies 04–07 use NumPy and SciPy for the independent [advanced reference checks](advanced/README.md). Studies 08–12 include additional independent [science reference checks](science/README.md). The figures and results were generated from the experiments. The integrated measurements were obtained on Windows using Python 3.13; the earlier series reports medians from three repeated local runs, and series 08–12 records the elapsed time of individual runs. Timing measurements include the listed computational work and are not cross-machine performance guarantees.
+The independent reference for studies 01–03 uses Python 3.13 and its standard library. Studies 04–07 use NumPy and SciPy for the independent [advanced reference checks](advanced/README.md). Studies 08–12 include additional independent [science reference checks](science/README.md), and studies 13–17 have [multiphysics reference checks](multiphysics/README.md). The figures and results were generated from the experiments. The integrated measurements were obtained on Windows using Python 3.13; the earlier series reports medians from three repeated local runs, and series 08–17 record the elapsed time of individual runs. Timing measurements include the listed computational work and are not cross-machine performance guarantees.
 
 - [Machine-readable benchmark measurements](benchmark_results.json)
 - [Detailed capacity comparison](queue_comparison.csv)
@@ -34,5 +39,6 @@ The independent reference for studies 01–03 uses Python 3.13 and its standard 
 - [Independent result-checking entry point](verify_results.py)
 - [Advanced numerical measurements and reproducibility](advanced/README.md)
 - [Multidisciplinary science measurements and independent verification](science/README.md)
+- [Multiphysics measurements and independent verification](multiphysics/README.md)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
