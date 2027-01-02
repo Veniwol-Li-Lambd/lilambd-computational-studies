@@ -1,0 +1,24 @@
+{
+  "device": "NVIDIA RTX A4500 Laptop GPU",
+  "compute_capability": [
+    8,
+    6
+  ],
+  "total_memory": 17179344896,
+  "runtime": 12090,
+  "driver": 13020,
+  "cupy": "14.3.0",
+  "numpy": "2.5.5",
+  "numba": "0.68.1",
+  "kernel_test": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0
+  ],
+  "free_total": [
+    16005464064,
+    17179344896
+  ]
+}

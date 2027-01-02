@@ -1,0 +1,7 @@
+{
+  "heat_legacy_cpu_max_abs": 1.30385160446167e-08,
+  "maxwell_legacy_cpu_max_abs": 0.0,
+  "fluid_negative_control_max": 0.0004229583386159419,
+  "heat_negative_control_max": 0.4217665362358093,
+  "maxwell_negative_control_max": 0.9373791217803955
+}

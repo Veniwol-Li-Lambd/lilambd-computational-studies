@@ -49,7 +49,11 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [38 · Distributed acoustic resonator](studies/38-acoustic-resonator-distributed.md) | 3 published resonators, one fundamental identified, two held out | Independent transfer roots and grid convergence |
 | [39 · PV diode model selection](studies/39-pv-diode-holdout.md) | 51 measured IV points, 18 model/fold combinations, MPP | Independent implicit diode roots |
 
-Series 01–39: 2027-01-01 to 2027-01-02.
+| [40 · GPU D3Q19 flow](studies/40-gpu-d3q19-vortex.md) | 80.6 million cells, CPU/GPU matched timings and Taylor–Green transient | Independent shear-wave reduction |
+| [41 · GPU heterogeneous heat](studies/41-gpu-heterogeneous-heat.md) | 1.024 billion cells, conservative heat transfer | Fourier decay and conservation |
+| [42 · GPU Yee FDTD and CPML](studies/42-gpu-yee-cpml.md) | 512 million periodic cells; 134 million CPML cells | Plane-wave dispersion and absorbing pulse |
+
+Series 01–42: 2027-01-01 to 2027-01-02.
 
 ## Reproduce
 
@@ -79,5 +83,7 @@ The independent reference for studies 01–03 uses Python 3.13 and its standard 
 - [日本語の個別研究記事・第34–36回](highfidelity-studies/ja/)
 - [Experimental discrepancy and held-out validation](validation-studies/README.md)
 - [日本語の個別研究記事・第37–39回](validation-studies/ja/)
+- [GPU scientific computing benchmarks](gpu-studies/README.md)
+- [日本語の個別研究記事・第40–42回](gpu-studies/ja/)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
