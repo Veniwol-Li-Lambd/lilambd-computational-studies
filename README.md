@@ -45,7 +45,11 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [35 · NASA battery discharge temperature](studies/35-nasa-battery-temperature.md) | 636 measured discharges; 257 held-out; health-aware temperature prediction | Independent exact thermal steps and ODE |
 | [36 · Cantilever root stiffness](studies/36-beam-root-identification.md) | One measured mode identifies support; two held-out modes | Continuum state transfer and direct dynamic stiffness |
 
-Series 01–36: 2027-01-01 to 2027-01-02.
+| [37 · Thermoviscous microchannel pressure](studies/37-microchannel-pressure-viscosity.md) | 3 published experiments, heating and geometry sensitivity; maximum pressure gap 47.2% → 19.6% | Independent 192-section graph assembly |
+| [38 · Distributed acoustic resonator](studies/38-acoustic-resonator-distributed.md) | 3 published resonators, one fundamental identified, two held out | Independent transfer roots and grid convergence |
+| [39 · PV diode model selection](studies/39-pv-diode-holdout.md) | 51 measured IV points, 18 model/fold combinations, MPP | Independent implicit diode roots |
+
+Series 01–39: 2027-01-01 to 2027-01-02.
 
 ## Reproduce
 
@@ -73,5 +77,7 @@ The independent reference for studies 01–03 uses Python 3.13 and its standard 
 - [日本語の個別研究記事・第30–33回](design-studies/ja/)
 - [High-fidelity and experimental validation studies](highfidelity-studies/README.md)
 - [日本語の個別研究記事・第34–36回](highfidelity-studies/ja/)
+- [Experimental discrepancy and held-out validation](validation-studies/README.md)
+- [日本語の個別研究記事・第37–39回](validation-studies/ja/)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
