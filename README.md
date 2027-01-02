@@ -53,7 +53,10 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [41 · GPU heterogeneous heat](studies/41-gpu-heterogeneous-heat.md) | 1.024 billion cells, conservative heat transfer | Fourier decay and conservation |
 | [42 · GPU Yee FDTD and CPML](studies/42-gpu-yee-cpml.md) | 512 million periodic cells; 134 million CPML cells | Plane-wave dispersion and absorbing pulse |
 
-Series 01–42: 2027-01-01 to 2027-01-02.
+| [43 · GPU pin-fin pressure loss](studies/43-gpu-pin-fin-pressure.md) | Two measured pin arrays, up to 120,000 steps, 266 billion updates on 24 pins | Independent TRT/geometry, figure-derived friction comparison |
+| [44 · GPU transient fin cooling](studies/44-gpu-fin-reservoir-transient.md) | 11-fin heat sink, 960 s, three calorimetry experiments | Dense face assembly and thermal energy closure |
+
+Series 01–44: 2027-01-01 to 2027-01-02.
 
 ## Reproduce
 
@@ -85,5 +88,7 @@ The independent reference for studies 01–03 uses Python 3.13 and its standard 
 - [日本語の個別研究記事・第37–39回](validation-studies/ja/)
 - [GPU scientific computing benchmarks](gpu-studies/README.md)
 - [日本語の個別研究記事・第40–42回](gpu-studies/ja/)
+- [Industrial-shape GPU validation](industrial-gpu/README.md)
+- [日本語の個別研究記事・第43–44回](industrial-gpu/ja/)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
