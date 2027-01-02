@@ -41,7 +41,11 @@ Small, reproducible studies in scientific computing, operations research and ver
 | [32 · RF tolerance-aware matching](studies/32-robust-rf-impedance-transformer.md) | 156 candidates across 12 process corners; three sections reduce reflection at the cost of delivery | Independent recursive impedance and power transfer |
 | [33 · Inverse thermal sensor design](studies/33-inverse-thermal-sensor-placement.md) | 180 inverse fits; 43 warnings; 28 independent refits | Independent FV observations, analytic slab and residual comparison |
 
-Series 01–33: 2027-01-01 to 2027-01-02.
+| [34 · Microchannel 3D conjugate cooling](studies/34-microchannel-3d-cht.md) | 32 synthetic grid and cover cases and six published-experiment grid cases | Independent dense CHT and hydraulic series |
+| [35 · NASA battery discharge temperature](studies/35-nasa-battery-temperature.md) | 636 measured discharges; 257 held-out; health-aware temperature prediction | Independent exact thermal steps and ODE |
+| [36 · Cantilever root stiffness](studies/36-beam-root-identification.md) | One measured mode identifies support; two held-out modes | Continuum state transfer and direct dynamic stiffness |
+
+Series 01–36: 2027-01-01 to 2027-01-02.
 
 ## Reproduce
 
@@ -67,5 +71,7 @@ The independent reference for studies 01–03 uses Python 3.13 and its standard 
 - [日本語の個別研究記事・第26–29回](frontier-studies/ja/)
 - [Design optimisation and identification studies](design-studies/README.md)
 - [日本語の個別研究記事・第30–33回](design-studies/ja/)
+- [High-fidelity and experimental validation studies](highfidelity-studies/README.md)
+- [日本語の個別研究記事・第34–36回](highfidelity-studies/ja/)
 
 The internal system implementation was created with AI assistance and tested independently against arithmetic, exhaustive enumeration and SQLite. These studies are demonstrative work, with the assumptions and limitations documented in each article.
